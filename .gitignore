@@ -1,0 +1,31 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Laravel
+/ironhub-api/vendor/
+/ironhub-api/storage/*.key
+/ironhub-api/.env
+/ironhub-api/storage/logs/
+/ironhub-api/storage/framework/cache/
+/ironhub-api/storage/framework/sessions/
+/ironhub-api/storage/framework/views/
+/ironhub-api/bootstrap/cache/
+
+# Expo / React Native
+APP-MOBILE/node_modules/
+APP-MOBILE/.expo/
+APP-MOBILE/dist/
+APP-MOBILE/web-build/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
